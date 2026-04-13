@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #35d7c0 0%, #21a9b7 100%);
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+.card {
+    width: 450px;
+    max-width: 100%;
+    min-height: 550px;
+    background-color: #ffffff;
+    border-radius: 30px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    position: relative;
+}
+.cover {
+    height: 200px;
+    background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.cover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0));
+}
+.avatar {
+    position: absolute;
+    top: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 6px solid #ffffff;
+    background-image: url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=240&q=80');
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 18px 30px rgba(0, 0, 0, 0.15);
+}
+.content {
+    padding: 95px 32px 32px;
+    text-align: center;
+}
+.content h1 {
+    margin: 0;
+    font-size: 26px;
+    letter-spacing: -0.03em;
+    color: #111827;
+}
+.location {
+    margin: 10px 0 18px;
+    color: #6b7280;
+    font-size: 15px;
+}
+.description {
+    margin: 0 auto 24px;
+    max-width: 380px;
+    color: #4b5563;
+    font-size: 15px;
+    line-height: 1.7;
+}
+.follow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 26px;
+    background-color: #111827;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+.follow:hover {
+    background-color: #374151;
+}
+.socials {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+.socials a {
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    padding: 10px 14px;
+    border-radius: 999px;
+    transition: all 0.2s ease;
+    background: rgba(229, 231, 235, 0.9);
+}
+.socials a:hover {
+    background: #111827;
+    color: #ffffff;
+}
+@media (max-width: 500px) {
+    .card {
+        margin: 20px;
+    }
+    .content {
+        padding-top: 90px;
+    }
+    .description {
+        max-width: 100%;
+    }
+}
